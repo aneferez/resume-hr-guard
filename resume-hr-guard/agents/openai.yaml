@@ -1,0 +1,8 @@
+interface:
+  display_name: "Resume HR Guard"
+  short_description: "Evidence-based resume and ATS validation"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "Use $resume-hr-guard to tailor my resume for this role and run the full HR validation."
+policy:
+  allow_implicit_invocation: true
